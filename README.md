@@ -314,3 +314,9 @@ The full guide above is in Chinese; the code comments and UI are in Chinese as w
 ## 许可证
 
 [GPL-3.0](LICENSE)。你可以自由使用、修改和再分发，但基于它发布的修改版也要以 GPL-3.0 开源。
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/love-letter-mailbox/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/love-letter-mailbox/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
